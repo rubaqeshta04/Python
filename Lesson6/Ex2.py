@@ -1,0 +1,6 @@
+theSentence = input("Enter a sentence:")
+print(theSentence.upper())
+print(len(theSentence))
+print(len(theSentence.split()))
+print("Python" in theSentence)
+print(theSentence[::-1])
